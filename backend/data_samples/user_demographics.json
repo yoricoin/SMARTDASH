@@ -1,0 +1,12 @@
+[
+  { "user_id": 101, "age": 25, "join_date": "2026-02-01", "country": "USA", "active": true, "page_views": 150, "purchase_amount": 75.50 },
+  { "user_id": 102, "age": 34, "join_date": "2026-02-02", "country": "Canada", "active": true, "page_views": 220, "purchase_amount": 120.00 },
+  { "user_id": 103, "age": 45, "join_date": "2026-02-03", "country": "UK", "active": false, "page_views": 40, "purchase_amount": 0.00 },
+  { "user_id": 104, "age": 22, "join_date": "2026-02-04", "country": "Germany", "active": true, "page_views": 310, "purchase_amount": 195.30 },
+  { "user_id": 105, "age": 28, "join_date": "2026-02-05", "country": "USA", "active": true, "page_views": 95, "purchase_amount": 45.00 },
+  { "user_id": 106, "age": 52, "join_date": "2026-02-06", "country": "France", "active": true, "page_views": 180, "purchase_amount": 89.90 },
+  { "user_id": 107, "age": 29, "join_date": "2026-02-07", "country": "UK", "active": true, "page_views": 250, "purchase_amount": 155.00 },
+  { "user_id": 108, "age": 41, "join_date": "2026-02-08", "country": "Germany", "active": false, "page_views": 12, "purchase_amount": 0.00 },
+  { "user_id": 109, "age": 31, "join_date": "2026-02-09", "country": "Canada", "active": true, "page_views": 190, "purchase_amount": 110.20 },
+  { "user_id": 110, "age": 27, "join_date": "2026-02-10", "country": "USA", "active": true, "page_views": 420, "purchase_amount": 310.00 }
+]

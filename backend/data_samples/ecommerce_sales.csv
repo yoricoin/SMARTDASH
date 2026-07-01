@@ -1,0 +1,31 @@
+order_date,product_category,region,sales_amount,units_sold,unit_price,discount_percentage,order_id
+2026-01-01,Electronics,North,1200.50,10,120.05,0.05,ORD001
+2026-01-02,Clothing,North,250.00,5,50.00,0.00,ORD002
+2026-01-03,Home & Kitchen,South,450.00,3,150.00,0.10,ORD003
+2026-01-04,Electronics,East,1500.00,12,125.00,0.00,ORD004
+2026-01-05,Clothing,West,80.00,2,40.00,0.15,ORD005
+2026-01-06,Home & Kitchen,East,600.00,4,150.00,0.05,ORD006
+2026-01-07,Electronics,West,950.00,8,118.75,0.00,ORD007
+2026-01-08,Clothing,South,120.00,3,40.00,0.00,ORD008
+2026-01-09,Home & Kitchen,North,300.00,2,150.00,0.10,ORD009
+2026-01-10,Electronics,South,2400.00,20,120.00,0.05,ORD010
+2026-01-11,Clothing,East,350.00,7,50.00,0.00,ORD011
+2026-01-12,Home & Kitchen,West,750.00,5,150.00,0.00,ORD012
+2026-01-13,Electronics,North,1100.00,10,110.00,0.10,ORD013
+2026-01-14,Clothing,South,160.00,4,40.00,0.00,ORD014
+2026-01-15,Home & Kitchen,East,450.00,3,150.00,0.05,ORD015
+2026-01-16,Electronics,West,1300.00,10,130.00,0.00,ORD016
+2026-01-17,Clothing,West,200.00,5,40.00,0.10,ORD017
+2026-01-18,Home & Kitchen,South,900.00,6,150.00,0.00,ORD018
+2026-01-19,Electronics,East,2600.00,22,118.18,0.05,ORD019
+2026-01-20,Clothing,North,450.00,9,50.00,0.00,ORD020
+2026-01-21,Home & Kitchen,West,300.00,2,150.00,0.10,ORD021
+2026-01-22,Electronics,South,1050.00,9,116.67,0.00,ORD022
+2026-01-23,Clothing,East,280.00,7,40.00,0.05,ORD023
+2026-01-24,Home & Kitchen,North,1050.00,7,150.00,0.00,ORD024
+2026-01-25,Electronics,West,1400.00,12,116.67,0.10,ORD025
+2026-01-26,Clothing,South,240.00,6,40.00,0.00,ORD026
+2026-01-27,Home & Kitchen,East,600.00,4,150.00,0.05,ORD027
+2026-01-28,Electronics,North,2200.00,18,122.22,0.00,ORD028
+2026-01-29,Clothing,West,150.00,3,50.00,0.10,ORD029
+2026-01-30,Home & Kitchen,South,1200.00,8,150.00,0.00,ORD030
